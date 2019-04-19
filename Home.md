@@ -9,7 +9,10 @@ We need to setup the Docker before doing any loraserver build.
 
 * [Build Process](https://www.loraserver.io/lora-gateway-os/community/source/)
 
-### NOTE: Make sure the permission for all the lora-* projects folder have full read write permission xrw.
+### NOTE: 
+          
+          Make sure the permission for all the lora-* projects folder have full read write permission xrw.
+          chmod 0777 -R lora-*
 
 ### Image types
 
